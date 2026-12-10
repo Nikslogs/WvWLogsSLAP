@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261210-190213-gtbm",
+      "title": "Markus Is One, Miss Léading",
+      "commanders": [
+        "Markus Is One",
+        "Miss Léading"
+      ],
+      "guild": {
+        "id": "187E83EC-8A2F-E611-80D4-E4115BE8E905",
+        "name": "Some Lazy Aussie Players",
+        "tag": "SLAP"
+      },
+      "dateStart": "2026-12-10T09:02:13.000Z",
+      "dateEnd": "2026-12-10T10:53:39.164Z",
+      "dateLabel": "12/10/2026, 7:02:13 PM - 12/10/2026, 8:53:39 PM",
+      "url": "https://Nikslogs.github.io/WvWLogsSLAP/?report=20261210-190213-gtbm",
+      "publishedBy": "Nikslogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 10,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 12
+      }
+    },
+    {
       "id": "20261207-191005-n8u6",
       "title": "Miss Léading",
       "commanders": [
