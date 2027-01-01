@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.1"
+    "version": "3.38.0"
   },
   "entries": [
+    {
+      "id": "20270101-191000-7i0i",
+      "title": "Miss Léading",
+      "commanders": [
+        "Miss Léading"
+      ],
+      "guild": {
+        "id": "187E83EC-8A2F-E611-80D4-E4115BE8E905",
+        "name": "Some Lazy Aussie Players",
+        "tag": "SLAP"
+      },
+      "dateStart": "2027-01-01T09:10:00.000Z",
+      "dateEnd": "2027-01-01T10:38:53.081Z",
+      "dateLabel": "1/1/2027, 7:10:00 PM - 1/1/2027, 8:38:53 PM",
+      "url": "https://Nikslogs.github.io/WvWLogsSLAP/?report=20270101-191000-7i0i",
+      "publishedBy": "Nikslogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 7
+      }
+    },
     {
       "id": "20261230-192422-o4r0",
       "title": "Miss Léading",
