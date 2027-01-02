@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20270102-190310-ebtl",
+      "title": "Luscious Apol Pai, Miss Léading",
+      "commanders": [
+        "Luscious Apol Pai",
+        "Miss Léading"
+      ],
+      "guild": {
+        "id": "187E83EC-8A2F-E611-80D4-E4115BE8E905",
+        "name": "Some Lazy Aussie Players",
+        "tag": "SLAP"
+      },
+      "dateStart": "2027-01-02T09:03:10.000Z",
+      "dateEnd": "2027-01-02T11:14:49.948Z",
+      "dateLabel": "1/2/2027, 7:03:10 PM - 1/2/2027, 9:14:49 PM",
+      "url": "https://Nikslogs.github.io/WvWLogsSLAP/?report=20270102-190310-ebtl",
+      "publishedBy": "Nikslogs",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 12,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 31,
+        "avgEnemySize": 23
+      }
+    },
+    {
       "id": "20270101-191000-7i0i",
       "title": "Miss Léading",
       "commanders": [
